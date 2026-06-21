@@ -108,7 +108,7 @@ with tab1:
 2. **Preprocessing** -- normalize, mask to valid India cells, stack last 7 days as input channels
 3. **Model** -- compact U-Net predicts next-day rainfall, tmax, tmin per grid cell
 4. **Validation** -- RMSE/MAE on held-out (latest, never-trained-on) days, skill score vs climatology and persistence baselines
-5. **Dashboard** -- this app: forecast map, what-if scenario module, validation charts
+5. **Dashboard** -- this app: forecast map, what-if scenario module, validation chartsn and cross simulation on synthetic data
         """
     )
     st.caption(
